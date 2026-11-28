@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi, I'm pranai k 👋
+**Aspiring Cybersecurity Researcher & Developer**
 
-<!--
-**redxwhite12k-dev/redxwhite12k-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🛡️ **Focus Areas:** Web & API Security, Linux CLI, Networking, Cryptography & OSINT
+- 💻 **Tools & Stack:** Linux (Ubuntu/Termux), Python, Bash, JavaScript, Git, Cloudflare
+- 🎯 **Current Goal:** Building hands-on cybersecurity tools, CTF write-ups, and preparing for IITK & IITM B.Cyber
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Featured Work & Repositories
+- **[CTF & Lab Write-Ups](https://github.com)** – Step-by-step solutions and vulnerability breakdowns for Linux, Web, and Crypto labs.
+- **[Security CLI Tools](https://github.com)** – Custom Python & Bash scripts for log analysis, hashing, and network reconnaissance.
+- **[ExamDocPro](https://github.com)** – 100% client-side document utility built for zero-server data privacy.
+
+---
+
+### 🔗 Practice Profiles
+- **GitHub:** [@redxwhite12k-dev](https://github.com)
+- **Labs:** TryHackMe / OverTheWire / PortSwigger *(updating as I complete modules)*
+
